@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Aspire/">
+    <Project Path="Electron.AppHost/Electron.AppHost.csproj" />
+    <Project Path="Electron.ServiceDefaults/Electron.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/Authentication/">
+    <Project Path="Electron.Auth/Electron.Auth.csproj" />
+  </Folder>
+  <Folder Name="/Resources/">
+    <Project Path="Libraries/Libraries.csproj" />
+  </Folder>
+  <Folder Name="/WebApps/">
+    <Project Path="Electron.ClientApp/Electron.ClientApp.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+</Solution>

@@ -1,0 +1,6 @@
+@Electron.Auth_HostAddress = http://localhost:5047
+
+GET {{Electron.Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
